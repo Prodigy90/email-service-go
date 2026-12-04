@@ -98,6 +98,7 @@ Templates are defined in categorized YAML files under `pkg/templates/`:
 - `welcome.yaml` — account_upgraded
 - `onboarding.yaml` — onboarding_day0-7 (day0 is the signup welcome), onboarding_unlinked_day1-7, post_trial_*
 - `onboarding_paid.yaml` — onboarding_paid_day1-7 (first-time payers who never had the trial series)
+- `payment_hold.yaml` — payment_hold_1/2 (signups held at the paywall who never opened checkout; step 1 is cap-exempt service mail)
 - `payments.yaml` — payment_success/failed, subscription_activated/renewed/cancelled/reminders
 - `refunds.yaml` — refund_pending/processed/failed
 - `affiliate.yaml` — payout_*, commission_*, access_revoked, affiliate_link_updated

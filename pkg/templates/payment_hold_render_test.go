@@ -5,6 +5,7 @@ import (
 	"testing"
 
 	"github.com/prodigy90/email-service-go/internal/domain"
+	"github.com/prodigy90/email-service-go/internal/service"
 )
 
 // payment_hold_1/2 go to a signup held at the paywall (no trial since
@@ -43,5 +44,17 @@ func TestPaymentHold_RendersForHeldSignups(t *testing.T) {
 				t.Errorf("%s: sign-offs (body, html) = %v, want one each", l, n)
 			}
 		}
+	}
+}
+
+// The first nudge is a purchase reminder an hour after signup, like
+// checkout_abandoned, so the daily marketing cap never holds it; the second
+// is ordinary series mail.
+func TestPaymentHold_CapClassification(t *testing.T) {
+	if !service.IsServiceTemplate("payment_hold_1") {
+		t.Error("payment_hold_1 must be cap-exempt service mail")
+	}
+	if service.IsServiceTemplate("payment_hold_2") {
+		t.Error("payment_hold_2 must count as marketing")
 	}
 }

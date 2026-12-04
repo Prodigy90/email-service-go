@@ -21,7 +21,9 @@ var lagos = time.FixedZone("Africa/Lagos", 3600)
 // transactional set (no unsubscribe header) plus the other mail the email map
 // keeps outside the system (root repo .scratch/onboarding-tight/03-email-map.md,
 // "Kept outside the system"): the day-0 welcome, the abandoned-checkout
-// reminder, the second payment-failed notice, and the walkthrough link a
+// reminder, the first payment-hold nudge (the same "your purchase is one step
+// away" mail for a held signup who never opened checkout, an hour after
+// signup), the second payment-failed notice, and the walkthrough link a
 // lead asked for minutes earlier. Also the affiliate-system's account mail
 // (payouts, commissions, access, link changes, signup): an affiliate's
 // commission notice must never be held behind a newsletter.
@@ -38,7 +40,7 @@ func serviceTemplates() []string {
 // extraServiceTemplates are service mail that still carries an unsubscribe
 // header (so it is not in transactionalTemplates).
 var extraServiceTemplates = []string{
-	"onboarding_day0", "checkout_abandoned", "payment_failed_attempt2", "vsl_walkthrough_link",
+	"onboarding_day0", "checkout_abandoned", "payment_hold_1", "payment_failed_attempt2", "vsl_walkthrough_link",
 	"payout_approved", "payout_rejected", "payout_processed", "commission_earned",
 	"commission_refunded", "access_revoked", "affiliate_link_updated", "affiliate_signup",
 }
