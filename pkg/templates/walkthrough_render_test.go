@@ -26,7 +26,7 @@ func TestVSLWalkthroughLink_Renders(t *testing.T) {
 		_ = os.WriteFile(out, []byte(html), 0o644)
 	}
 
-	if subject != "How to automate your WhatsApp (your 16-minute video)" {
+	if subject != "How to automate your WhatsApp (your 10-minute video)" {
 		t.Errorf("subject = %q", subject)
 	}
 	if !strings.Contains(body, watch) || !strings.Contains(html, `href="`+watch+`"`) {

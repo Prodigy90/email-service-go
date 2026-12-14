@@ -5,7 +5,7 @@
 #
 # Data: WatchURL, HelpURL (both defaulted by the backend), PreviewText optional.
 vsl_walkthrough_link:
-  subject: "How to automate your WhatsApp (your 16-minute video)"
+  subject: "How to automate your WhatsApp (your 10-minute video)"
   preview_text: "The video you asked for. Watch it when you're ready."
   body: |
     Hi there,
@@ -31,7 +31,7 @@ vsl_walkthrough_link:
       <meta http-equiv="X-UA-Compatible" content="IE=edge">
       <meta name="color-scheme" content="light dark">
       <meta name="supported-color-schemes" content="light dark">
-      <title>How to automate your WhatsApp (your 16-minute video)</title>
+      <title>How to automate your WhatsApp (your 10-minute video)</title>
       <!--[if mso]>
       <noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
       <![endif]-->
