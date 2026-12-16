@@ -437,10 +437,6 @@ const (
 	TemplatePostTrialDay9  = "post_trial_day9"  // Social proof
 	TemplatePostTrialDay10 = "post_trial_day10" // Final discount
 
-	// Triggered emails
-	TemplateStalledNoSession = "stalled_no_session" // Signed up but no session created
-	TemplateStalledSession   = "stalled_session"    // Session created but not connected
-
 	// Migration blast (April 2026 — wasbot.ng → wasbot.app)
 	TemplateMigrationBlastApr2026 = "migration_blast_apr2026"
 
